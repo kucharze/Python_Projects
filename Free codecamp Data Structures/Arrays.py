@@ -8,3 +8,6 @@
 
 # Python lists are like arrays but store references to objects rather than the actual objects themselves.
 # Every reference is a pointer to the actual object in memory.
+# 8 bytes is one pointer element in a list.
+
+a = [1, 2, 3, 4, 5]
