@@ -11,3 +11,7 @@
 # 8 bytes is one pointer element in a list.
 
 a = [1, 2, 3, 4, 5]
+a.append(6)  # Adds 6 to the end of the list
+
+#Capacity of a list is the number of elements it can hold before it needs to resize.
+# Reserved cells
