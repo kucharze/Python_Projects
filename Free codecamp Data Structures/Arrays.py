@@ -53,3 +53,11 @@ d = a[1:]   # Returns a new list containing elements from index 1 to the end of 
 
 #Assignment is not a copy
 d = a  # d is now a reference to the same list as a
+
+grid = [[0] * 3] * 3  # Creates a 3x3 grid with all elements initialized to 0
+# A trap because all the rows are references to the same list, 
+# so changing one element will change all the rows.
+
+#The correct way to create a 2D list is to use a list comprehension:
+grid = [[0] * 3 for _ in range(3)]  
+# Creates a 3x3 grid with all elements initialized to 0, and each row is a separate list.
