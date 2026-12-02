@@ -5,3 +5,6 @@
 # The address of the nth element can be calculated using the formula:
 # Address of nth element = Address of first element + (n - 1) * size
 # (n - 1) is the index of an element
+
+# Python lists are like arrays but store references to objects rather than the actual objects themselves.
+# Every reference is a pointer to the actual object in memory.
