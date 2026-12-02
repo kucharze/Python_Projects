@@ -39,3 +39,17 @@ def find(nums, target):
         if nums[i] == target:
             return True
     return False
+
+# Worst case time complexity of the above function is O(n) because in the worst case, 
+# we may have to check all the elements in the list to find the target.
+
+
+#Slicing
+b = a[1:4]  # Returns a new list containing elements from index 1 to 3 (4 is not included)
+c = a[:3]   # Returns a new list containing elements from index 0 to 2 (3 is not included)
+d = a[1:]   # Returns a new list containing elements from index 1 to the end of the list
+
+#time complexity of slicing is O(k) where k is the number of elements in the slice.
+
+#Assignment is not a copy
+d = a  # d is now a reference to the same list as a
