@@ -13,3 +13,7 @@ class Node:
 a = Node(1) # Create a node with data 1
 b = Node(2) # Create a node with data 2
 c = Node(3) # Create a node with data 3
+
+# Reading a linked list is a O(n) operation because 
+# we need to traverse the list to find the node we want to read.
+# Don't know address of the next node, so we need to traverse the list to find it.
