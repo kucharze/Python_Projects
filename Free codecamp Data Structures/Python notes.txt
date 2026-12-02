@@ -1,0 +1,5 @@
+Big O notation rules
+
+1. Drop the constants
+2. Keep the biggest part
+3. Worst case
