@@ -15,3 +15,5 @@ a.append(6)  # Adds 6 to the end of the list
 
 #Capacity of a list is the number of elements it can hold before it needs to resize.
 # Reserved cells
+# If the length of the list becomes greater than the capacity, 
+# the list will resize itself to accommodate more elements.
