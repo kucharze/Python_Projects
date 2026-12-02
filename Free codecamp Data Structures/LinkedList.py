@@ -17,3 +17,8 @@ c = Node(3) # Create a node with data 3
 # Reading a linked list is a O(n) operation because 
 # we need to traverse the list to find the node we want to read.
 # Don't know address of the next node, so we need to traverse the list to find it.
+
+#Insert, Remove, Doubly linked list
+
+#Insertion
+#Do not need to move any notes
