@@ -10,9 +10,13 @@ class Node:
 
 #head is the first node of the linked list
         
-a = Node(1) # Create a node with data 1
-b = Node(2) # Create a node with data 2
-c = Node(3) # Create a node with data 3
+a = Node(10) # Create a node with data 1
+b = Node(20) # Create a node with data 2
+c = Node(30) # Create a node with data 3
+
+a.next = b # a points to b
+b.next = c # b points to c
+Head = a # Head points to a
 
 # Reading a linked list is a O(n) operation because 
 # we need to traverse the list to find the node we want to read.
@@ -22,3 +26,6 @@ c = Node(3) # Create a node with data 3
 
 #Insertion
 #Do not need to move any notes
+n = Node(15) # Create a node with data 15
+n.next = b # n points to b
+a.next = n # a points to n
