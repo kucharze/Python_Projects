@@ -29,3 +29,13 @@ a.pop()  # Removes and returns the last element of the list
 
 a.pop(0)  # Removes and returns the first element of the list
 #Elements after the removed element are shifted to the left, so it has O(n) time complexity.
+
+#Using in keyword to check if an element is in the list
+if 4 in a:
+    print("4 is in the list")
+    
+def find(nums, target):
+    for i in range(len(nums)):
+        if nums[i] == target:
+            return True
+    return False
