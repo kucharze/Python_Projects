@@ -17,3 +17,11 @@ a.append(6)  # Adds 6 to the end of the list
 # Reserved cells
 # If the length of the list becomes greater than the capacity, 
 # the list will resize itself to accommodate more elements.
+# Most append times are O(1) but occasionally it will be O(n) when the list needs to resize.
+
+# Inserting at the beginning of the list
+a.insert(0, 0)  # Inserts 0 at the beginning of the list
+#O(n) time complexity because all the elements need to be shifted to the right.
+
+#removing an element from the list
+a.remove(3)  # Removes the first occurrence of 3 from the list
