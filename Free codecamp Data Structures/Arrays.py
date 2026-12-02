@@ -26,4 +26,6 @@ a.insert(0, 0)  # Inserts 0 at the beginning of the list
 #removing an element from the list
 a.remove(3)  # Removes the first occurrence of 3 from the list
 a.pop()  # Removes and returns the last element of the list
+
 a.pop(0)  # Removes and returns the first element of the list
+#Elements after the removed element are shifted to the left, so it has O(n) time complexity.
