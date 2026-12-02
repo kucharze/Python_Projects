@@ -1,0 +1,7 @@
+# Arrays are a group of elements stored on next to the other in memory. They are used to store multiple values in a single variable. 
+# In Python, arrays can be implemented using lists or the array module.
+# Find the pattern of an address of an element in an array. 
+# The address of the first element is given, and the size of each element is known. 
+# The address of the nth element can be calculated using the formula:
+# Address of nth element = Address of first element + (n - 1) * size
+# (n - 1) is the index of an element
