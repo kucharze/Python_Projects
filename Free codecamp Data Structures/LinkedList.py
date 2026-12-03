@@ -41,3 +41,7 @@ a.next = n.next # a points to b, n is removed from the list
 #inserting at end of the linked list
 # Will take O(N) time complexity because we need to traverse the entire list to find the last node.
 # Can be fixed if we keep a tail reference to the last node of the linked list.
+
+#Doubly linked list
+# Each node has a pointer to the next node and the previous node.
+# This allows for bidirectional traversal of the list.
