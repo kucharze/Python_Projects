@@ -29,3 +29,7 @@ Head = a # Head points to a
 n = Node(15) # Create a node with data 15
 n.next = b # n points to b
 a.next = n # a points to n
+
+#delete a node
+a.next = n.next # a points to b, n is removed from the list
+#Python will clean the memory of the node n because there are no references to it.
