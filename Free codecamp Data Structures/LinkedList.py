@@ -33,3 +33,11 @@ a.next = n # a points to n
 #delete a node
 a.next = n.next # a points to b, n is removed from the list
 #Python will clean the memory of the node n because there are no references to it.
+
+#Finding a node
+#We need to traverse the list to find the node we want to find.
+# O(n) time complexity because we may have to traverse the entire list to find the node we want.
+
+#inserting at end of the linked list
+# Will take O(N) time complexity because we need to traverse the entire list to find the last node.
+# Can be fixed if we keep a tail reference to the last node of the linked list.
