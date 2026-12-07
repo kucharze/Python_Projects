@@ -13,3 +13,4 @@ print(stack[-1]) # Peek the top element of the stack, 3
 print(stack.pop()) # Pop the top element of the stack, 3
 
 #Poping on an empty stack will raise an IndexError, so we need to check if the stack is empty before popping.
+#push, pop, and peek are O(1) operations because we only need to change the pointer of the top element of the stack.
