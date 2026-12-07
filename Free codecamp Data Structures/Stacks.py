@@ -9,3 +9,7 @@ stack.append(1) # Push 1 to the stack
 stack.append(2) # Push 2 to the stack
 stack.append(3) # Push 3 to the stack
 print(stack) # [1, 2, 3]
+print(stack[-1]) # Peek the top element of the stack, 3
+print(stack.pop()) # Pop the top element of the stack, 3
+
+#Poping on an empty stack will raise an IndexError, so we need to check if the stack is empty before popping.
