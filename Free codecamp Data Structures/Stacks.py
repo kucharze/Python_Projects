@@ -3,3 +3,9 @@
 #1. Push - Add an element to the top of the stack
 #2. Pop - Remove the top element from the stack
 #3. Peek - Return the top element of the stack without removing it
+
+stack = []
+stack.append(1) # Push 1 to the stack
+stack.append(2) # Push 2 to the stack
+stack.append(3) # Push 3 to the stack
+print(stack) # [1, 2, 3]
