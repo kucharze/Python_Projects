@@ -18,6 +18,4 @@ def bfs(maze, start, end):
                 visited.add((nr, nc))
                 queue.append(((nr, nc), dist + 1))
             
-
-    
     return False
