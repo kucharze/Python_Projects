@@ -5,9 +5,11 @@ def is_balanced(s):
     pairs = {')': '(', '}': '{', ']': '['}
     
     for char in s:
-        if char in pairs.values():  # If it's an opening bracket
+        if char in "({[":
             bracket_stack.append(char)
-        elif char in pairs.keys():  # If it's a closing bracket
+        elif char in ")}]":
             if not bracket_stack or bracket_stack[-1] != pairs[char]:
                 return False
             bracket_stack.pop()
+            
+    return len(bracket_stack) == 0
