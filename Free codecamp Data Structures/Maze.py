@@ -1,0 +1,3 @@
+maze = []
+
+#Breath First Search
