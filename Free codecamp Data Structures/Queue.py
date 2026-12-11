@@ -8,3 +8,13 @@
 import queue
 
 queue = queue.Queue()
+
+from collections import deque
+#Deque is a double-ended queue that allows you to 
+#add and remove items from both ends of the queue.
+# It is implemented as a doubly linked list, which 
+# makes it more efficient than a regular list for 
+# adding and removing items from the front of the queue.
+
+#Deque is faster than a list for adding and removig items
+#The list does not require shiftig elements around when adding them
