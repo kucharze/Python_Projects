@@ -7,14 +7,17 @@ def bfs(maze, start, end):
     visited.add(start)
     
     while queue:
-        current = queue.popleft()
+        (r,c), dist = queue.popleft()
         
-        if current == end:
-            return True
+        if (r,c) == end:
+            return dist
         
-        for neighbor in get_neighbors(maze, current):
-            if neighbor not in visited:
-                visited.add(neighbor)
-                queue.append(neighbor)
+        for dr, dc in DIRS:
+            nr, nc = r + dr, c + dc
+            if inside(nr, nc) and maze[nr][nc] != '#' and (nr, nc) not in visited:
+                visited.add((nr, nc))
+                queue.append(((nr, nc), dist + 1))
+            
+
     
     return False
