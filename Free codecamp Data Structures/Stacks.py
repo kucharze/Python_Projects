@@ -19,3 +19,5 @@ print(stack.pop()) # Pop the top element of the stack, 3
 # Back button
 # The call stack in programming languages
 # - The function that is called last is the first one to be executed when the function returns.
+
+#infiite recursion will cause a stack overflow error because the call stack has a limited size.
