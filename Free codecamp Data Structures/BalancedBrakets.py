@@ -13,3 +13,10 @@ def is_balanced(s):
             bracket_stack.pop()
             
     return len(bracket_stack) == 0
+
+# Test cases
+print(is_balanced("()"))  # True
+print(is_balanced("()[]{}"))  # True
+print(is_balanced("(]"))  # False
+print(is_balanced("([)]"))  # False
+print(is_balanced("{[]}"))  # True
