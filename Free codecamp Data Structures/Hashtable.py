@@ -12,3 +12,16 @@ def hash_function(key):
 # Search, insert, delete
 
 #Problem with collisions, when two different keys hash to the same index
+# 2 solutions to collisions:
+# 1. Chaining - store a list of values at each index in the hashtable
+# 2. Open addressing - find the next available index in the hashtable
+
+#Open addressing example
+
+class HashTable:
+    def __init__(self, size=8):
+        self.size = size
+        self.cells = [[] for _ in range(size)]
+        
+    def insert(self, key):
+        return sum(ord(char) for char in key) % self.size
