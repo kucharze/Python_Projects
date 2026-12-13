@@ -32,3 +32,9 @@ class HashTable:
             if pair[0] == key:
                 pair[1] = value
                 return
+        cell.append([key, value])
+
+
+    def get(self, key):
+        for k, v in self.cells[self.index(key)]:
+            pass
