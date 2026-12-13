@@ -16,12 +16,19 @@ def hash_function(key):
 # 1. Chaining - store a list of values at each index in the hashtable
 # 2. Open addressing - find the next available index in the hashtable
 
-#Open addressing example
+#Hashtable example
 
 class HashTable:
     def __init__(self, size=8):
         self.size = size
         self.cells = [[] for _ in range(size)]
         
-    def insert(self, key):
-        return sum(ord(char) for char in key) % self.size
+    def index(self, key):
+        return sum(ord(c) for c in key) % self.size
+
+    def put(self, key, value):
+        cell = self.cells[self.index(key)]
+        for pair in cell:
+            if pair[0] == key:
+                pair[1] = value
+                return
