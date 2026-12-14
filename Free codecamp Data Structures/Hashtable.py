@@ -37,4 +37,7 @@ class HashTable:
 
     def get(self, key):
         for k, v in self.cells[self.index(key)]:
-            pass
+            if k == key:
+                return v
+
+        return None
