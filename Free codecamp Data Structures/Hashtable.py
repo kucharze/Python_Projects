@@ -46,3 +46,8 @@ class HashTable:
 #When above 0.75, we double the size of the list
 # - Resize the array
 #Keys must be hashable
+
+#Hash table problems
+# 1. Counting
+from collections import Counter
+counts =  Counter("mississippi")
