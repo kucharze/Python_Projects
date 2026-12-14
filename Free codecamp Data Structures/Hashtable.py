@@ -53,3 +53,5 @@ from collections import Counter
 counts =  Counter("mississippi")
 print(counts)#Dictionary of elements and how many times they are present
 print(counts.most_common)#Prints out dict with top results
+
+# 2. Duplicates
