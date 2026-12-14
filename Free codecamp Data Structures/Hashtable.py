@@ -41,3 +41,8 @@ class HashTable:
                 return v
 
         return None
+
+#Load factor - Num elements/Num cells
+#When above 0.75, we double the size of the list
+# - Resize the array
+#Keys must be hashable
