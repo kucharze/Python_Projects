@@ -75,6 +75,7 @@ for w in words:
 
 # 5. First Unique Letter
 # Count with counter
+#trades memory for speed
 
 counts = Counter("swiss")
 
@@ -82,3 +83,7 @@ for i, ch in enumerate("swiss"):
     if counts[ch] == 1:
         print(ch,i)
 
+#Three things to remember
+#1 A hash function turns a key into an index: O(1)
+#2 Collisions: Chaining, open addressing, resize
+#3 In Python: dict and set first
