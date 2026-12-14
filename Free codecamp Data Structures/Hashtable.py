@@ -67,3 +67,8 @@ def two_sums(nums,target):
             return seen[need], i
         seen[n] = i
 
+#4. Group Anagrams
+groups = {}
+for w in words:
+    key = "".join(sorted(w))
+    groups.setdefault(key, []).appened(w)
