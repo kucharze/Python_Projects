@@ -72,3 +72,13 @@ groups = {}
 for w in words:
     key = "".join(sorted(w))
     groups.setdefault(key, []).appened(w)
+
+# 5. First Unique Letter
+# Count with counter
+
+counts = Counter("swiss")
+
+for i, ch in enumerate("swiss"):
+    if counts[ch] == 1:
+        print(ch,i)
+
