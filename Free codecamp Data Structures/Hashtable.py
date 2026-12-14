@@ -55,3 +55,7 @@ print(counts)#Dictionary of elements and how many times they are present
 print(counts.most_common)#Prints out dict with top results
 
 # 2. Duplicates
+# If a set is smaller than a list, there are duplicates
+
+# 3. Two sum
+# fast way to solve it is to use a dictionary
