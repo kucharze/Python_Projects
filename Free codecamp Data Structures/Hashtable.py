@@ -59,3 +59,11 @@ print(counts.most_common)#Prints out dict with top results
 
 # 3. Two sum
 # fast way to solve it is to use a dictionary
+def two_sums(nums,target):
+    seen = {}
+    for i,n in enumerate(nums):
+        need = target
+        if need in seen:
+            return seen[need], i
+        seen[n] = i
+
