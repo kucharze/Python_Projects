@@ -3,3 +3,7 @@
 # Parent - The node above a given node
 # Leaf - A node without children
 # Siblings - Nodes that share a parent
+# Subtree - A node and all the nodes below it
+# Depth of a node - The number of steps from a root to this node
+
+# Most popular type - Binary tree
