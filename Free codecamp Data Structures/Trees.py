@@ -21,3 +21,13 @@ root.left = Node(2)
 root.right = Node(3)
 root.left.left = Node(4)
 root.left.right = Node(5)
+
+#Types of tree traversal
+# inorder
+def inorder(node):
+    if node is None:
+        return
+
+    inorder(node.left)
+    print(node.value)
+    inorder(node.right)
