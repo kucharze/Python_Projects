@@ -7,3 +7,5 @@
 # Depth of a node - The number of steps from a root to this node
 
 # Most popular type - Binary tree
+# Every node has at most two children
+# - Left Child, - Right Child
