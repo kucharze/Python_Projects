@@ -9,3 +9,9 @@
 # Most popular type - Binary tree
 # Every node has at most two children
 # - Left Child, - Right Child
+
+class Node:
+    def __init__(self, value):
+        self.value = value
+        self.left = None
+        self.right = None
