@@ -23,6 +23,9 @@ root.left.left = Node(4)
 root.left.right = Node(5)
 
 #Types of tree traversal
+#preorder
+#Postorder
+
 # inorder
 def inorder(node):
     if node is None:
