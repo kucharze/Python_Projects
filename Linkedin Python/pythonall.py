@@ -22,6 +22,5 @@ def valid_rgbs(rgb):
     '''Recieves (r,g,b) tuple,
         Checks if each rgb int is within (0, 255)
     '''
-    valid = [0 <= val <= 255 for val in rgb]
 
-    return all(valid)
+    return all([0 <= val <= 255 for val in rgb])
