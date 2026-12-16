@@ -6,6 +6,18 @@
 # - Anything you can loop over using a for loop
 # - Eg - lists, tuples, strings, sets, and dictionaries
 
+# def valid_rgbs(rgb):
+#     '''Recieves (r,g,b) tuple,
+#         Checks if each rgb int is within (0, 255)
+#     '''
+#     for val in rgb:
+#         if not 0 <= val <= 255:
+#             return False
+
+#     return True
+
+
+#This version will use a list comprehension
 def valid_rgbs(rgb):
     '''Recieves (r,g,b) tuple,
         Checks if each rgb int is within (0, 255)
