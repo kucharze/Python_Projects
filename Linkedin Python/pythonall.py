@@ -2,6 +2,9 @@
 #Returns true if all inputed values return a true value
 #False otherwise
 
+#iterable
+# - Anything you can loop over using a for loop
+
 def valid_rgbs(rgb):
     '''Recieves (r,g,b) tuple,
         Checks if each rgb int is within (0, 255)
