@@ -17,7 +17,9 @@
 #     return True
 
 
-#This version will use a list comprehension
+#This version will use a list comprehension and all function
+# all(condition(item) for item in iterable)
+
 def valid_rgbs(rgb):
     '''Recieves (r,g,b) tuple,
         Checks if each rgb int is within (0, 255)
