@@ -6,3 +6,5 @@ def contains_digit(input_str):
         if char.isdigit():
             return True
     return False
+
+print(any(("asdf",'')))
