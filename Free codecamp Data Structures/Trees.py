@@ -24,7 +24,7 @@ root.left.right = Node(5)
 
 #Types of tree traversal
 #preorder
-#Postorder
+#Postorder - Useful when we must persist children
 
 # inorder
 def inorder(node):
@@ -34,3 +34,6 @@ def inorder(node):
     inorder(node.left)
     print(node.value)
     inorder(node.right)
+
+#level order
+#goes in order from top to bottom
