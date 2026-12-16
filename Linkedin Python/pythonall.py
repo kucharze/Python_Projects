@@ -4,6 +4,7 @@
 
 #iterable
 # - Anything you can loop over using a for loop
+# - Eg - lists, tuples, strings, sets, and dictionaries
 
 def valid_rgbs(rgb):
     '''Recieves (r,g,b) tuple,
